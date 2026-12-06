@@ -1,0 +1,25 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "<APPLE_TEAM_ID>.com.mikelabad.quietspine"
+        ],
+        "components": [
+          {
+            "/": "/quiet-spine/s"
+          },
+          {
+            "/": "/quiet-spine/s/*"
+          },
+          {
+            "/": "/es/quiet-spine/s"
+          },
+          {
+            "/": "/es/quiet-spine/s/*"
+          }
+        ]
+      }
+    ]
+  }
+}
